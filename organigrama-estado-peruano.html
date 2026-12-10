@@ -44,14 +44,14 @@
           },
           colors: {
             brand: {
-              royal: '#041473',
-              royalMid: '#061B8C',
-              cobalt: '#0A2CB8',
-              electric: '#0055FF',
-              glow: '#3B82F6',
-              glowLight: '#60A5FA',
-              ink: '#0F172A',
-              inkMuted: '#475569'
+              royal: '#111216',
+              royalMid: '#191B22',
+              cobalt: '#242731',
+              electric: '#2563EB',
+              glow: '#60A5FA',
+              glowLight: '#93C5FD',
+              ink: '#18181B',
+              inkMuted: '#52525B'
             }
           }
         }
@@ -83,7 +83,7 @@
     }
 
     .org-branch.active {
-      stroke: #0055FF;
+      stroke: var(--color-electric);
       stroke-width: 3;
       stroke-dasharray: 8 6;
       animation: branchFlow 1.2s linear infinite;
@@ -97,16 +97,16 @@
     .org-node {
       background: #F4F7FB;
       border: 1px solid #E2E8F0;
-      color: #0F172A;
+      color: var(--text-on-light);
       transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       cursor: pointer;
     }
 
     .org-node:hover {
       background: #FFFFFF;
-      border-color: #0055FF;
+      border-color: var(--color-electric);
       transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(4, 20, 115, 0.08);
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .org-node .org-node-sub {
@@ -114,11 +114,11 @@
     }
 
     .org-node.active {
-      background: #041473;
+      background: var(--color-royal-dark);
       color: #FFFFFF;
-      border-color: #041473;
+      border-color: var(--color-royal-dark);
       transform: translateY(-3px);
-      box-shadow: 0 14px 28px -8px rgba(4, 20, 115, 0.35);
+      box-shadow: 0 14px 28px -8px color-mix(in srgb, var(--color-royal-dark) 36%, transparent);
     }
 
     .org-node.active .org-node-sub {
@@ -154,18 +154,18 @@
 
     .case-tab:hover,
     .filter-pill:hover {
-      border-color: #0055FF;
-      color: #041473;
+      border-color: var(--color-electric);
+      color: var(--color-royal-dark);
       background: #FFFFFF;
-      box-shadow: 0 8px 24px rgba(4, 20, 115, 0.08);
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .case-tab.active,
     .filter-pill.active {
-      background: #0055FF;
+      background: var(--color-electric);
       color: #FFFFFF;
-      border-color: #0055FF;
-      box-shadow: 0 10px 22px -8px rgba(0, 85, 255, 0.45);
+      border-color: var(--color-electric);
+      box-shadow: 0 10px 22px -8px color-mix(in srgb, var(--color-electric) 45%, transparent);
     }
 
     .quick-topic {
@@ -177,8 +177,8 @@
     }
 
     .quick-topic:hover {
-      border-color: #0055FF;
-      color: #0055FF;
+      border-color: var(--color-electric);
+      color: var(--color-electric);
       background: #EFF6FF;
     }
 
@@ -192,21 +192,21 @@
     }
 
     .step-node:hover {
-      border-color: #0055FF;
-      box-shadow: 0 8px 24px rgba(4, 20, 115, 0.08);
+      border-color: var(--color-electric);
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .step-node.is-done {
       background: #EFF6FF;
-      border-color: #93C5FD;
-      color: #041473;
+      border-color: var(--accent-glow-light);
+      color: var(--color-royal-dark);
     }
 
     .step-node.is-active {
-      background: #041473;
-      border-color: #041473;
+      background: var(--color-royal-dark);
+      border-color: var(--color-royal-dark);
       color: #FFFFFF;
-      box-shadow: 0 12px 24px -8px rgba(4, 20, 115, 0.35);
+      box-shadow: 0 12px 24px -8px color-mix(in srgb, var(--color-royal-dark) 36%, transparent);
       transform: translateY(-2px);
     }
 
@@ -253,16 +253,16 @@
     }
 
     .flip-scene:hover .flip-front {
-      border-color: #0055FF;
-      box-shadow: 0 8px 24px rgba(4, 20, 115, 0.08);
+      border-color: var(--color-electric);
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .flip-back {
       background: #FFFFFF;
-      border: 1.5px solid #0055FF;
+      border: 1.5px solid var(--color-electric);
       color: #334155;
       transform: rotateY(180deg);
-      box-shadow: 0 14px 30px -10px rgba(4, 20, 115, 0.14);
+      box-shadow: 0 14px 30px -10px color-mix(in srgb, var(--color-royal-dark) 14%, transparent);
     }
 
     @media (max-width: 639px) {
@@ -282,8 +282,8 @@
 
     .quiz-option:hover:not(:disabled) {
       background: #EFF6FF;
-      border-color: #0055FF;
-      box-shadow: 0 8px 20px rgba(4, 20, 115, 0.08);
+      border-color: var(--color-electric);
+      box-shadow: 0 8px 20px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .quiz-option.is-correct {
@@ -304,7 +304,7 @@
   </style>
 </head>
 
-<body class="article-editorial antialiased overflow-x-hidden selection:bg-[#0055FF]/20 selection:text-[#041473]">
+<body class="article-editorial antialiased overflow-x-hidden selection:bg-brand-electric/20 selection:text-[color:var(--color-royal-dark)]">
 
   <!-- BARRA DE PROGRESO DE LECTURA -->
   <div id="reading-progress" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
@@ -361,27 +361,6 @@
     </div>
   </header>
 
-  <!-- BARRA SUPERIOR FLOTANTE DE REDES SOCIALES -->
-  <div class="social-top-bar" aria-label="Redes sociales">
-    <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
-      </svg>
-      <span>Facebook</span>
-    </a>
-    <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-      </svg>
-      <span>TikTok</span>
-    </a>
-    <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-      </svg>
-      <span>LinkedIn</span>
-    </a>
-  </div>
 
   <!-- ÍNDICE LATERAL FLOTANTE (SOLO ESCRITORIO ANCHO · SCROLL-SPY) -->
   <nav class="roadmap-rail" aria-label="Hoja de ruta del artículo">
@@ -412,7 +391,7 @@
   <header class="relative roadmap-container pt-5 pb-10 md:pt-7 md:pb-12">
     <div class="editorial-hero-card rounded-3xl p-7 sm:p-10">
       <div class="mb-5">
-        <a href="blog.html" class="inline-flex items-center gap-2 text-xs font-bold text-[#041473] hover:text-[#0055FF] transition group">
+        <a href="blog.html" class="inline-flex items-center gap-2 text-xs font-bold text-[color:var(--color-royal-dark)] hover:text-[color:var(--color-electric)] transition group">
           <span class="group-hover:-translate-x-1 transition-transform">←</span>
           <span>Volver al Blog</span>
         </a>
@@ -420,14 +399,14 @@
 
       <!-- Metadatos funcionales -->
       <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-medium text-[#64748B] mb-4">
-        <span class="font-bold text-[#041473]">Gestión del Estado</span>
+        <span class="font-bold text-[color:var(--color-royal-dark)]">Gestión del Estado</span>
         <span aria-hidden="true">•</span>
         <span>Por <strong class="text-[#0F172A]">Brander Trujillo</strong></span>
         <span aria-hidden="true">•</span>
         <span>6 min de lectura</span>
       </div>
 
-      <h1 class="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-black tracking-tight text-[#041473] leading-[1.10]">
+      <h1 class="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-black tracking-tight text-[color:var(--color-royal-dark)] leading-[1.10]">
         ¿Cómo funciona realmente el Estado peruano?
       </h1>
 
@@ -480,7 +459,7 @@
         <div class="space-y-3">
           <div class="flex items-center gap-3">
             <span class="stage-num">01</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
               El mapa general: ¿Cómo se divide el Estado?
             </h2>
           </div>
@@ -492,7 +471,7 @@
         <div class="space-y-4">
           <!-- Nodo Raíz + Conexiones SVG -->
           <div class="flex flex-col items-center">
-            <div class="px-6 py-3 rounded-2xl bg-[#041473] text-white text-center shadow-md">
+            <div class="px-6 py-3 rounded-2xl bg-[var(--color-royal-dark)] text-white text-center shadow-md">
               <span class="block text-sm sm:text-base font-extrabold">🇵🇪 Estado Peruano</span>
               <span class="block text-[11px] text-white/80">Un solo país · Poderes separados y contrapesos</span>
             </div>
@@ -573,7 +552,7 @@
         <div class="space-y-3">
           <div class="flex items-center gap-3">
             <span class="stage-num">02</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
               Quién resuelve qué en tu día a día
             </h2>
           </div>
@@ -593,7 +572,7 @@
                 type="text"
                 id="entity-search"
                 placeholder="Escribe un tema: DNI, carreteras, colegios, hospitales, impuestos..."
-                class="w-full rounded-xl bg-white text-[#0F172A] placeholder:text-[#64748B] pl-11 pr-10 py-3 text-sm font-medium border border-[#CBD5E1] focus:outline-none focus:border-[#0055FF] focus:ring-2 focus:ring-[#0055FF]/20 transition"
+                class="w-full rounded-xl bg-white text-[#0F172A] placeholder:text-[#64748B] pl-11 pr-10 py-3 text-sm font-medium border border-[#CBD5E1] focus:outline-none focus:border-[color:var(--color-electric)] focus:ring-2 focus:ring-brand-electric/20 transition"
                 autocomplete="off"
               />
               <button
@@ -660,7 +639,7 @@
         <div class="space-y-3">
           <div class="flex items-center gap-3">
             <span class="stage-num">03</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
               El Estado en movimiento: ¿Cómo se conectan?
             </h2>
           </div>
@@ -692,7 +671,7 @@
           <div id="stepper-nodes" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
 
           <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
-            <div id="stepper-progress" class="h-full bg-gradient-to-r from-[#041473] to-[#0055FF] transition-all duration-300" style="width: 25%"></div>
+            <div id="stepper-progress" class="h-full bg-gradient-to-r from-[var(--color-royal-dark)] to-[var(--color-electric)] transition-all duration-300" style="width: 25%"></div>
           </div>
 
           <div id="stepper-detail" class="panel-animate rounded-2xl bg-white border border-[#E2E8F0] p-5 sm:p-6"></div>
@@ -719,7 +698,7 @@
           <div class="space-y-3">
             <div class="flex items-center gap-3">
               <span class="stage-num">04</span>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                 Lo que cambió: del organigrama de 2013 a hoy
               </h2>
             </div>
@@ -741,27 +720,27 @@
                 <div class="space-y-3">
                   <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
                     <span class="px-2.5 py-1 rounded-md bg-[#F4F7FB] text-[#64748B] border border-[#E2E8F0] line-through">2013: Congreso Unicameral</span>
-                    <span class="text-[#0055FF]" aria-hidden="true">→</span>
-                    <span class="px-2.5 py-1 rounded-md bg-[#0055FF] text-white">Hoy</span>
+                    <span class="text-[color:var(--color-electric)]" aria-hidden="true">→</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[var(--color-electric)] text-white">Hoy</span>
                   </div>
-                  <h3 class="text-lg sm:text-xl font-extrabold text-[#041473] leading-snug">
+                  <h3 class="text-lg sm:text-xl font-extrabold text-[color:var(--color-royal-dark)] leading-snug">
                     Congreso Bicameral: Senado y Cámara de Diputados
                   </h3>
-                  <p class="text-xs font-bold text-[#0055FF]">Ley N.° 31988 · Reforma Constitucional</p>
+                  <p class="text-xs font-bold text-[color:var(--color-electric)]">Ley N.° 31988 · Reforma Constitucional</p>
                 </div>
-                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[#0055FF]">
+                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[color:var(--color-electric)]">
                   <span>Clic para girar la tarjeta</span>
                   <span aria-hidden="true">↻</span>
                 </div>
               </div>
               <div class="flip-face flip-back">
                 <div class="space-y-2.5">
-                  <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">Antes vs. Hoy · Ley N.° 31988</div>
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">Antes vs. Hoy · Ley N.° 31988</div>
                   <p class="text-sm text-[#334155] leading-relaxed">
                     <strong class="text-[#0F172A]">Antes (2013):</strong> Una sola cámara de 130 congresistas proponía y aprobaba todas las leyes en un mismo espacio.
                   </p>
                   <p class="text-sm text-[#334155] leading-relaxed">
-                    <strong class="text-[#0F172A]">Hoy:</strong> Se restablece la bicameralidad con <strong class="text-[#041473]">Diputados</strong> (debate inicial) y <strong class="text-[#041473]">Senado</strong> (cámara revisora y designación de altas autoridades).
+                    <strong class="text-[#0F172A]">Hoy:</strong> Se restablece la bicameralidad con <strong class="text-[color:var(--color-royal-dark)]">Diputados</strong> (debate inicial) y <strong class="text-[color:var(--color-royal-dark)]">Senado</strong> (cámara revisora y designación de altas autoridades).
                   </p>
                 </div>
                 <div class="text-right text-xs font-bold text-[#64748B]">Volver al frente ↺</div>
@@ -776,27 +755,27 @@
                 <div class="space-y-3">
                   <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
                     <span class="px-2.5 py-1 rounded-md bg-[#F4F7FB] text-[#64748B] border border-[#E2E8F0] line-through">2013: CNM</span>
-                    <span class="text-[#0055FF]" aria-hidden="true">→</span>
-                    <span class="px-2.5 py-1 rounded-md bg-[#0055FF] text-white">Hoy</span>
+                    <span class="text-[color:var(--color-electric)]" aria-hidden="true">→</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[var(--color-electric)] text-white">Hoy</span>
                   </div>
-                  <h3 class="text-lg sm:text-xl font-extrabold text-[#041473] leading-snug">
+                  <h3 class="text-lg sm:text-xl font-extrabold text-[color:var(--color-royal-dark)] leading-snug">
                     Junta Nacional de Justicia (JNJ)
                   </h3>
-                  <p class="text-xs font-bold text-[#0055FF]">Ley N.° 30904 · Referéndum 2018</p>
+                  <p class="text-xs font-bold text-[color:var(--color-electric)]">Ley N.° 30904 · Referéndum 2018</p>
                 </div>
-                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[#0055FF]">
+                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[color:var(--color-electric)]">
                   <span>Clic para girar la tarjeta</span>
                   <span aria-hidden="true">↻</span>
                 </div>
               </div>
               <div class="flip-face flip-back">
                 <div class="space-y-2.5">
-                  <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">Antes vs. Hoy · Ley N.° 30904</div>
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">Antes vs. Hoy · Ley N.° 30904</div>
                   <p class="text-sm text-[#334155] leading-relaxed">
                     <strong class="text-[#0F172A]">Antes (2013):</strong> El CNM nombraba jueces y fiscales mediante cuotas que perdieron credibilidad institucional.
                   </p>
                   <p class="text-sm text-[#334155] leading-relaxed">
-                    <strong class="text-[#0F172A]">Hoy:</strong> La <strong class="text-[#041473]">JNJ</strong> evalúa, nombra y sanciona a jueces, fiscales y jefes de ONPE y RENIEC por concurso público de méritos.
+                    <strong class="text-[#0F172A]">Hoy:</strong> La <strong class="text-[color:var(--color-royal-dark)]">JNJ</strong> evalúa, nombra y sanciona a jueces, fiscales y jefes de ONPE y RENIEC por concurso público de méritos.
                   </p>
                 </div>
                 <div class="text-right text-xs font-bold text-[#64748B]">Volver al frente ↺</div>
@@ -811,27 +790,27 @@
                 <div class="space-y-3">
                   <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
                     <span class="px-2.5 py-1 rounded-md bg-[#F4F7FB] text-[#64748B] border border-[#E2E8F0] line-through">2013: Min. de Agricultura</span>
-                    <span class="text-[#0055FF]" aria-hidden="true">→</span>
-                    <span class="px-2.5 py-1 rounded-md bg-[#0055FF] text-white">Hoy</span>
+                    <span class="text-[color:var(--color-electric)]" aria-hidden="true">→</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[var(--color-electric)] text-white">Hoy</span>
                   </div>
-                  <h3 class="text-lg sm:text-xl font-extrabold text-[#041473] leading-snug">
+                  <h3 class="text-lg sm:text-xl font-extrabold text-[color:var(--color-royal-dark)] leading-snug">
                     MIDAGRI (Desarrollo Agrario y Riego)
                   </h3>
-                  <p class="text-xs font-bold text-[#0055FF]">Ley N.° 31075 · Enfoque Rural y Riego</p>
+                  <p class="text-xs font-bold text-[color:var(--color-electric)]">Ley N.° 31075 · Enfoque Rural y Riego</p>
                 </div>
-                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[#0055FF]">
+                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[color:var(--color-electric)]">
                   <span>Clic para girar la tarjeta</span>
                   <span aria-hidden="true">↻</span>
                 </div>
               </div>
               <div class="flip-face flip-back">
                 <div class="space-y-2.5">
-                  <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">Antes vs. Hoy · Ley N.° 31075</div>
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">Antes vs. Hoy · Ley N.° 31075</div>
                   <p class="text-sm text-[#334155] leading-relaxed">
                     <strong class="text-[#0F172A]">Antes (2013):</strong> Tenía una estructura tradicional centrada en producción agrícola primaria.
                   </p>
                   <p class="text-sm text-[#334155] leading-relaxed">
-                    <strong class="text-[#0F172A]">Hoy:</strong> El <strong class="text-[#041473]">MIDAGRI</strong> prioriza la agricultura familiar, la infraestructura de riego tecnificado y la gestión del agua rural.
+                    <strong class="text-[#0F172A]">Hoy:</strong> El <strong class="text-[color:var(--color-royal-dark)]">MIDAGRI</strong> prioriza la agricultura familiar, la infraestructura de riego tecnificado y la gestión del agua rural.
                   </p>
                 </div>
                 <div class="text-right text-xs font-bold text-[#64748B]">Volver al frente ↺</div>
@@ -846,27 +825,27 @@
                 <div class="space-y-3">
                   <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
                     <span class="px-2.5 py-1 rounded-md bg-[#F4F7FB] text-[#64748B] border border-[#E2E8F0] line-through">2013: OSCE</span>
-                    <span class="text-[#0055FF]" aria-hidden="true">→</span>
-                    <span class="px-2.5 py-1 rounded-md bg-[#0055FF] text-white">Hoy</span>
+                    <span class="text-[color:var(--color-electric)]" aria-hidden="true">→</span>
+                    <span class="px-2.5 py-1 rounded-md bg-[var(--color-electric)] text-white">Hoy</span>
                   </div>
-                  <h3 class="text-lg sm:text-xl font-extrabold text-[#041473] leading-snug">
+                  <h3 class="text-lg sm:text-xl font-extrabold text-[color:var(--color-royal-dark)] leading-snug">
                     OECE (Contrataciones Públicas Eficientes)
                   </h3>
-                  <p class="text-xs font-bold text-[#0055FF]">Ley N.° 32069 · Compras con Valor</p>
+                  <p class="text-xs font-bold text-[color:var(--color-electric)]">Ley N.° 32069 · Compras con Valor</p>
                 </div>
-                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[#0055FF]">
+                <div class="flex items-center justify-between pt-3 border-t border-[#E2E8F0] text-xs font-bold text-[color:var(--color-electric)]">
                   <span>Clic para girar la tarjeta</span>
                   <span aria-hidden="true">↻</span>
                 </div>
               </div>
               <div class="flip-face flip-back">
                 <div class="space-y-2.5">
-                  <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">Antes vs. Hoy · Ley N.° 32069</div>
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">Antes vs. Hoy · Ley N.° 32069</div>
                   <p class="text-sm text-[#334155] leading-relaxed">
                     <strong class="text-[#0F172A]">Antes (2013):</strong> El OSCE supervisaba licitaciones bajo un enfoque formalista centrado en trámites.
                   </p>
                   <p class="text-sm text-[#334155] leading-relaxed">
-                    <strong class="text-[#0F172A]">Hoy:</strong> El <strong class="text-[#041473]">OECE</strong> impulsa compras públicas digitales, trazables y orientadas a obtener mejor calidad por cada sol invertido.
+                    <strong class="text-[#0F172A]">Hoy:</strong> El <strong class="text-[color:var(--color-royal-dark)]">OECE</strong> impulsa compras públicas digitales, trazables y orientadas a obtener mejor calidad por cada sol invertido.
                   </p>
                 </div>
                 <div class="text-right text-xs font-bold text-[#64748B]">Volver al frente ↺</div>
@@ -886,7 +865,7 @@
         <div class="space-y-3">
           <div class="flex items-center gap-3">
             <span class="stage-num">05</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
               Ponlo a prueba en 1 minuto
             </h2>
           </div>
@@ -898,7 +877,7 @@
         <!-- Tarjeta centrada del Quiz -->
         <div class="editorial-card--tint rounded-3xl p-6 sm:p-8 shadow-sm">
           <div id="quiz-header" class="flex items-center justify-between gap-4 mb-4">
-            <span id="quiz-step-label" class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">
+            <span id="quiz-step-label" class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">
               Caso 1 de 4
             </span>
             <span id="quiz-score-live" class="text-xs font-bold text-[#64748B]">
@@ -907,7 +886,7 @@
           </div>
 
           <div id="quiz-progress-track" class="w-full h-2 rounded-full bg-slate-200 overflow-hidden mb-6">
-            <div id="quiz-progress-fill" class="h-full bg-gradient-to-r from-[#041473] to-[#0055FF] transition-all duration-300" style="width: 25%"></div>
+            <div id="quiz-progress-fill" class="h-full bg-gradient-to-r from-[var(--color-royal-dark)] to-[var(--color-electric)] transition-all duration-300" style="width: 25%"></div>
           </div>
 
           <div id="quiz-body" class="space-y-5">
@@ -927,7 +906,7 @@
           <div id="quiz-result" class="hidden text-center py-4 space-y-5">
             <div id="quiz-result-icon" class="text-5xl">🏆</div>
             <div class="space-y-2">
-              <h3 id="quiz-result-title" class="text-2xl sm:text-3xl font-extrabold text-[#041473]"></h3>
+              <h3 id="quiz-result-title" class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)]"></h3>
               <p id="quiz-result-msg" class="text-sm sm:text-base text-[#334155] max-w-lg mx-auto"></p>
             </div>
             <button type="button" id="quiz-restart-btn" class="btn-primary px-8 py-3.5 text-sm font-bold cursor-pointer">
@@ -1008,24 +987,30 @@
 
       </div>
 
-      <div
-        class="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/75">
-        <span>© <span id="year"></span> Brander Trujillo — Todos los derechos reservados.</span>
+      <!-- Redes Sociales en Footer -->
+      <div class="social-footer-bar pb-8" aria-label="Redes sociales">
+        <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+          </svg>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+        <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
 
-        <div class="flex items-center gap-5">
-          <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="Facebook">
-            Facebook
-          </a>
-          <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="TikTok">
-            TikTok
-          </a>
-          <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="LinkedIn">
-            LinkedIn
-          </a>
-        </div>
+      <div class="pt-6 border-t border-white/15 flex items-center justify-center text-center text-xs text-white/75">
+        <span>© <span id="year"></span> Brander Trujillo — Todos los derechos reservados.</span>
       </div>
     </div>
   </footer>
@@ -1066,7 +1051,7 @@
       }
 
       const updateScrollSpy = () => {
-        const triggerY = window.scrollY + 190;
+        const triggerY = window.scrollY + 140;
         let currentId = stageSections[0]?.dataset.stage || 'etapa-1';
         for (const sec of stageSections) {
           if (sec.offsetTop <= triggerY) {
@@ -1186,26 +1171,26 @@
           <div class="flex items-center gap-3.5 pb-5 border-b border-[#E2E8F0]">
             <span class="w-12 h-12 rounded-2xl bg-white border border-[#E2E8F0] flex items-center justify-center text-2xl shrink-0">${d.icon}</span>
             <div>
-              <h3 class="text-xl sm:text-2xl font-extrabold text-[#041473]">${d.title}</h3>
-              <p class="text-xs font-bold text-[#0055FF]">${d.tag}</p>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-[color:var(--color-royal-dark)]">${d.title}</h3>
+              <p class="text-xs font-bold text-[color:var(--color-electric)]">${d.tag}</p>
             </div>
           </div>
 
           <div class="mt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="rounded-2xl bg-white border border-[#E2E8F0] p-4 space-y-2">
-              <div class="text-xs font-extrabold uppercase tracking-wider text-[#041473]">💬 En palabras simples</div>
+              <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-royal-dark)]">💬 En palabras simples</div>
               <p class="text-sm text-[#334155] leading-relaxed">${d.simple}</p>
             </div>
 
             <div class="rounded-2xl bg-white border border-[#E2E8F0] p-4 space-y-2">
-              <div class="text-xs font-extrabold uppercase tracking-wider text-[#041473]">🧩 Quiénes lo integran</div>
+              <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-royal-dark)]">🧩 Quiénes lo integran</div>
               <ul class="space-y-1.5 text-xs sm:text-sm text-[#0F172A] font-medium">
-                ${d.members.map(m => `<li class="flex items-start gap-2"><span class="text-[#0055FF] font-bold">•</span><span>${m}</span></li>`).join('')}
+                ${d.members.map(m => `<li class="flex items-start gap-2"><span class="text-[color:var(--color-electric)] font-bold">•</span><span>${m}</span></li>`).join('')}
               </ul>
             </div>
 
             <div class="rounded-2xl bg-[#EFF6FF] border border-[#BFDBFE] p-4 space-y-2">
-              <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">✨ En tu día a día</div>
+              <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">✨ En tu día a día</div>
               <p class="text-sm text-[#0F172A] leading-relaxed">${d.daily}</p>
             </div>
           </div>
@@ -1336,7 +1321,7 @@
           return `
             <button type="button" class="step-node ${stateClass} rounded-2xl p-3.5 text-left flex flex-col justify-between gap-2" data-step="${idx}">
               <div class="flex items-center justify-between w-full">
-                <span class="step-num w-6 h-6 rounded-full bg-[#F4F7FB] text-[#041473] text-xs font-extrabold flex items-center justify-center">${idx + 1}</span>
+                <span class="step-num w-6 h-6 rounded-full bg-[#F4F7FB] text-[color:var(--color-royal-dark)] text-xs font-extrabold flex items-center justify-center">${idx + 1}</span>
                 <span class="text-lg" aria-hidden="true">${s.icon}</span>
               </div>
               <div>
@@ -1369,10 +1354,10 @@
               ${currentStep.icon}
             </div>
             <div class="space-y-1.5">
-              <div class="text-xs font-extrabold uppercase tracking-wider text-[#0055FF]">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-[color:var(--color-electric)]">
                 Paso ${activeStepIdx + 1} · ${currentStep.short}
               </div>
-              <h3 class="text-lg sm:text-xl font-extrabold text-[#041473]">
+              <h3 class="text-lg sm:text-xl font-extrabold text-[color:var(--color-royal-dark)]">
                 ${currentStep.entity}
               </h3>
               <p class="text-sm sm:text-base text-[#334155] leading-relaxed">
@@ -1519,15 +1504,15 @@
             e.tipo === 'ministerio' ? 'Ministerio' :
             e.tipo === 'autonomo' ? 'Autónomo (OCA)' : 'Técnico · MEF';
           const badgeClass =
-            e.tipo === 'ministerio' ? 'bg-[#EFF6FF] text-[#041473] border-[#BFDBFE]' :
-            e.tipo === 'autonomo' ? 'bg-sky-50 text-[#0A2CB8] border-sky-200' :
+            e.tipo === 'ministerio' ? 'bg-[#EFF6FF] text-[color:var(--color-royal-dark)] border-[#BFDBFE]' :
+            e.tipo === 'autonomo' ? 'bg-sky-50 text-[color:var(--color-cobalt-bridge)] border-sky-200' :
             'bg-emerald-50 text-emerald-800 border-emerald-200';
 
           return `
             <div class="editorial-card editorial-card-hover rounded-2xl p-4 h-full flex flex-col justify-between gap-2">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="text-xs font-black tracking-wide text-[#0055FF]">${e.sigla}</span>
+                  <span class="text-xs font-black tracking-wide text-[color:var(--color-electric)]">${e.sigla}</span>
                   <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${badgeClass}">${badgeLabel}</span>
                 </div>
                 <h3 class="text-sm font-extrabold text-[#0F172A] leading-snug">${e.nombre}</h3>
@@ -1687,7 +1672,7 @@
 
         optionsEl.innerHTML = q.options.map((opt, idx) => `
           <button type="button" class="quiz-option rounded-xl p-4 text-left text-sm font-semibold flex items-center gap-3" data-idx="${idx}">
-            <span class="w-6 h-6 rounded-full bg-[#F4F7FB] border border-[#CBD5E1] text-[#041473] text-xs font-extrabold flex items-center justify-center shrink-0">${String.fromCharCode(65 + idx)}</span>
+            <span class="w-6 h-6 rounded-full bg-[#F4F7FB] border border-[#CBD5E1] text-[color:var(--color-royal-dark)] text-xs font-extrabold flex items-center justify-center shrink-0">${String.fromCharCode(65 + idx)}</span>
             <span>${opt}</span>
           </button>
         `).join('');

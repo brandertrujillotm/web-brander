@@ -110,18 +110,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 4b. Estado visual del Navbar y barra fija de redes al hacer scroll + sincronización de altura
+  // 4b. Estado visual del Navbar al hacer scroll + sincronización de altura
   const siteHeader = document.querySelector('header.site-header');
-  const socialTopBar = document.querySelector('.social-top-bar');
 
   const syncStickyOffsets = () => {
     if (siteHeader && siteHeader.firstElementChild) {
       const navHeight = Math.round(siteHeader.firstElementChild.getBoundingClientRect().height + 1);
       document.documentElement.style.setProperty('--navbar-height', `${navHeight}px`);
-    }
-    if (socialTopBar) {
-      const socialHeight = Math.round(socialTopBar.getBoundingClientRect().height);
-      document.documentElement.style.setProperty('--social-bar-height', `${socialHeight}px`);
     }
   };
 
@@ -133,9 +128,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const handleHeaderScroll = () => {
       const scrolled = window.scrollY > 18;
       siteHeader.classList.toggle('is-scrolled', scrolled);
-      if (socialTopBar) {
-        socialTopBar.classList.toggle('is-scrolled', scrolled);
-      }
     };
     handleHeaderScroll();
     window.addEventListener('scroll', handleHeaderScroll, { passive: true });

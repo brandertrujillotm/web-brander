@@ -24,14 +24,14 @@
           fontFamily: { sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'] },
           colors: {
             brand: {
-              royal: '#041473',
-              royalMid: '#061B8C',
-              cobalt: '#0A2CB8',
-              electric: '#0055FF',
-              glow: '#3B82F6',
-              glowLight: '#60A5FA',
-              ink: '#0F172A',
-              inkMuted: '#475569'
+              royal: '#111216',
+              royalMid: '#191B22',
+              cobalt: '#242731',
+              electric: '#2563EB',
+              glow: '#60A5FA',
+              glowLight: '#93C5FD',
+              ink: '#18181B',
+              inkMuted: '#52525B'
             }
           }
         }
@@ -69,17 +69,17 @@
     }
 
     .phase-btn:hover {
-      border-color: #0055FF;
+      border-color: var(--color-electric);
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(4, 20, 115, 0.08);
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--color-royal-dark) 9%, transparent);
     }
 
     .phase-btn .phase-label {
-      color: #0055FF;
+      color: var(--color-electric);
     }
 
     .phase-btn .phase-name {
-      color: #0F172A;
+      color: var(--text-on-light);
     }
 
     .phase-btn .phase-sub {
@@ -87,11 +87,11 @@
     }
 
     .phase-btn.active {
-      background: #041473;
-      border-color: #041473;
+      background: var(--color-royal-dark);
+      border-color: var(--color-royal-dark);
       color: #FFFFFF;
       transform: translateY(-2px);
-      box-shadow: 0 14px 28px -8px rgba(4, 20, 115, 0.35);
+      box-shadow: 0 14px 28px -8px color-mix(in srgb, var(--color-royal-dark) 36%, transparent);
     }
 
     .phase-btn.active .phase-label {
@@ -127,15 +127,15 @@
       height: 440px;
       border-radius: 1.25rem;
       overflow: hidden;
-      background: radial-gradient(circle at 50% 45%, #0A2CB8 0%, #061B8C 58%, #041473 100%);
+      background: radial-gradient(circle at 50% 45%, var(--color-cobalt-bridge) 0%, var(--color-royal-mid) 58%, var(--color-royal-dark) 100%);
       border: 1px solid #CBD5E1;
     }
     .label-3d {
       position: absolute;
       pointer-events: none;
-      background: rgba(4, 20, 115, 0.92);
+      background: color-mix(in srgb, var(--color-royal-dark) 92%, transparent);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.24);
       padding: 4px 10px;
       border-radius: 999px;
       font-size: 0.72rem;
@@ -143,11 +143,11 @@
       color: white;
       transform: translate(-50%, -50%);
       white-space: nowrap;
-      box-shadow: 0 6px 18px rgba(2, 10, 64, 0.68);
+      box-shadow: 0 6px 18px color-mix(in srgb, var(--color-royal-dark) 72%, transparent);
     }
   </style>
 </head>
-<body class="article-editorial antialiased overflow-x-hidden selection:bg-[#0055FF]/20 selection:text-[#041473]">
+<body class="article-editorial antialiased overflow-x-hidden selection:bg-brand-electric/20 selection:text-[color:var(--color-royal-dark)]">
 
   <!-- BARRA DE PROGRESO DE LECTURA -->
   <div id="reading-progress" aria-hidden="true"></div>
@@ -205,41 +205,20 @@
     </div>
   </header>
 
-  <!-- BARRA SUPERIOR DE REDES SOCIALES -->
-  <div class="social-top-bar" aria-label="Redes sociales">
-    <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
-      </svg>
-      <span>Facebook</span>
-    </a>
-    <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-      </svg>
-      <span>TikTok</span>
-    </a>
-    <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-      </svg>
-      <span>LinkedIn</span>
-    </a>
-  </div>
 
     <!-- CABECERA DEL ARTÍCULO DE BLOG (HERO EDITORIAL CLARO SOBRE #F4F7FB) -->
     <header class="relative max-w-5xl mx-auto px-4 sm:px-8 pt-5 pb-10 md:pt-7 md:pb-12">
         <div class="editorial-hero-card rounded-3xl p-7 sm:p-10 md:p-12">
             <!-- Enlace de retorno al blog -->
             <div class="mb-5">
-                <a href="blog.html" class="inline-flex items-center gap-2 text-xs font-bold text-[#041473] hover:text-[#0055FF] transition group">
+                <a href="blog.html" class="inline-flex items-center gap-2 text-xs font-bold text-[color:var(--color-royal-dark)] hover:text-[color:var(--color-electric)] transition group">
                     <span class="group-hover:-translate-x-1 transition-transform">←</span>
                     <span>Volver al Blog</span>
                 </a>
             </div>
             <!-- Metadatos del Post -->
             <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-medium text-[#64748B] mb-4">
-                <span class="font-bold text-[#041473]">Inversión Pública Subnacional • Ley N° 29230</span>
+                <span class="font-bold text-[color:var(--color-royal-dark)]">Inversión Pública Subnacional • Ley N° 29230</span>
                 <span aria-hidden="true">•</span>
                 <span>Por <strong class="text-[#0F172A]">Brander Trujillo</strong></span>
                 <span aria-hidden="true">•</span>
@@ -248,7 +227,7 @@
                 <span>Fuentes: MEF, ProInversión, AFIN/EY, Salinas Rivas y Sánchez Povis</span>
             </div>
 
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#041473] leading-tight">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[color:var(--color-royal-dark)] leading-tight">
                 Obras por Impuestos (OxI): La Alternativa Estratégica para Acelerar la Inversión en las Municipalidades Distritales del Perú
             </h1>
 
@@ -261,7 +240,7 @@
                 <div class="flex items-center gap-3.5">
                     <div class="w-11 h-11 rounded-full bg-white border border-[#E2E8F0] flex items-center justify-center text-xl shrink-0 shadow-sm">🏛️</div>
                     <div>
-                        <div class="text-xs font-bold text-[#041473] uppercase tracking-wider">Guía Práctica para Gobiernos Locales y Mancomunidades</div>
+                        <div class="text-xs font-bold text-[color:var(--color-royal-dark)] uppercase tracking-wider">Guía Práctica para Gobiernos Locales y Mancomunidades</div>
                         <div class="text-xs sm:text-sm text-[#475569] mt-0.5">Diseñado para alcaldes distritales, gerentes municipales, equipos de Invierte.pe y empresas privadas financistas.</div>
                     </div>
                 </div>
@@ -289,7 +268,7 @@
         <section id="introduccion" class="editorial-band editorial-band--white">
             <article class="max-w-5xl mx-auto px-4 sm:px-8 py-14 sm:py-16 space-y-8">
                 <div class="max-w-3xl mx-auto space-y-5">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                         1. El reto de los gobiernos locales y la nueva relación público-privada
                     </h2>
                     <p class="text-[#334155] text-base leading-relaxed">
@@ -305,23 +284,23 @@
 
                 <!-- 3 Tarjetas del Modelo Win-Win-Win (AFIN/EY y Sánchez Povis) -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2">
-                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[#0055FF]">
+                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[color:var(--color-electric)]">
                         <div class="text-2xl mb-2">🏛️</div>
-                        <h3 class="text-base font-extrabold text-[#041473] mb-1.5">1. Gana la Municipalidad Distrital</h3>
+                        <h3 class="text-base font-extrabold text-[color:var(--color-royal-dark)] mb-1.5">1. Gana la Municipalidad Distrital</h3>
                         <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">
                             Acelera su inversión pública adelantando el uso de sus recursos futuros de Canon sin pagar intereses financieros, reduciendo la discrecionalidad y evitando obras paralizadas por licitaciones fallidas.
                         </p>
                     </div>
-                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[#041473]">
+                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[color:var(--color-royal-dark)]">
                         <div class="text-2xl mb-2">👨‍👩‍👧‍👦</div>
-                        <h3 class="text-base font-extrabold text-[#041473] mb-1.5">2. Gana la Ciudadanía del Distrito</h3>
+                        <h3 class="text-base font-extrabold text-[color:var(--color-royal-dark)] mb-1.5">2. Gana la Ciudadanía del Distrito</h3>
                         <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">
                             Recibe infraestructura y servicios públicos de alta calidad en menor tiempo (agua potable, colegios equipados, postas médicas, caminos), materializando el rol social del Estado en zonas rurales.
                         </p>
                     </div>
-                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[#0055FF]">
+                    <div class="editorial-card--tint editorial-card-hover rounded-2xl p-6 border-l-4 border-l-[color:var(--color-electric)]">
                         <div class="text-2xl mb-2">🏢</div>
-                        <h3 class="text-base font-extrabold text-[#041473] mb-1.5">3. Gana la Empresa Privada</h3>
+                        <h3 class="text-base font-extrabold text-[color:var(--color-royal-dark)] mb-1.5">3. Gana la Empresa Privada</h3>
                         <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">
                             Direcciona el pago de su Impuesto a la Renta de 3ra Categoría hacia obras tangibles en su zona de influencia, fortaleciendo su reputación corporativa y relacionamiento comunitario sin perder liquidez tributaria.
                         </p>
@@ -329,9 +308,9 @@
                 </div>
 
                 <!-- Cita Destacada Editorial -->
-                <blockquote class="max-w-3xl mx-auto p-6 rounded-2xl bg-[#F4F7FB] border border-[#E2E8F0] border-l-4 border-l-[#0055FF] text-[#0F172A] italic text-sm sm:text-base leading-relaxed">
+                <blockquote class="max-w-3xl mx-auto p-6 rounded-2xl bg-[#F4F7FB] border border-[#E2E8F0] border-l-4 border-l-[color:var(--color-electric)] text-[#0F172A] italic text-sm sm:text-base leading-relaxed">
                     "Bajo el régimen de Obras por Impuestos, el celo natural de la división entre lo público y lo privado se difumina: los particulares pueden incluso identificar necesidades en la población, diseñar proyectos de solución ceñidos a los parámetros de Invierte.pe y proponer su priorización a la Municipalidad para cerrar brechas sociales trabajando juntos."
-                    <span class="block not-italic text-xs font-bold text-[#041473] mt-3">— Basado en el análisis del Régimen de Obras por Impuestos (Ley N° 29230)</span>
+                    <span class="block not-italic text-xs font-bold text-[color:var(--color-royal-dark)] mt-3">— Basado en el análisis del Régimen de Obras por Impuestos (Ley N° 29230)</span>
                 </blockquote>
             </article>
         </section>
@@ -341,21 +320,21 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-8 py-14 sm:py-16 space-y-6">
                 <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
                     <div>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                             2. Maqueta 3D: Actores que intervienen en el Ecosistema de Obras por Impuestos
                         </h2>
                         <p class="text-[#334155] text-sm sm:text-base mt-2 max-w-3xl">
                             Interactúa con la escena 3D para explorar cómo se relacionan el Titular del Proyecto (Municipalidad), la Empresa Privada Financista, la Empresa Ejecutora (Contratista), la Entidad Privada Supervisora (EPS), ProInversión, la Contraloría (CGR) y el MEF.
                         </p>
                     </div>
-                    <div class="bg-white border border-[#CBD5E1] text-xs text-[#041473] px-3.5 py-2 rounded-xl flex items-center gap-2 shrink-0 font-semibold shadow-sm">
+                    <div class="bg-white border border-[#CBD5E1] text-xs text-[color:var(--color-royal-dark)] px-3.5 py-2 rounded-xl flex items-center gap-2 shrink-0 font-semibold shadow-sm">
                         <span>🖱️ Arrastra para rotar en 3D</span>
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
                     <!-- Visor 3D (escena espacial azul rey para máximo contraste con los modelos) -->
-                    <div class="lg:col-span-8 relative rounded-2xl border border-[#CBD5E1] shadow-xl overflow-hidden bg-[#041473]">
+                    <div class="lg:col-span-8 relative rounded-2xl border border-[#CBD5E1] shadow-xl overflow-hidden bg-[var(--color-royal-dark)]">
                         <div id="canvas-container">
                             <div id="label-estado" class="label-3d border-[#60A5FA]/70 text-[#BFDBFE]">🏛️ Municipalidad Distrital + MEF</div>
                             <div id="label-empresa" class="label-3d border-blue-400/70 text-blue-200">🏢 Empresa Financista + Ejecutora</div>
@@ -364,9 +343,9 @@
                         </div>
 
                         <!-- Controles sobre el canvas -->
-                        <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 bg-[#041473]/88 backdrop-blur-md p-3 rounded-xl border border-white/20">
+                        <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 bg-brand-royal/[0.88] backdrop-blur-md p-3 rounded-xl border border-white/20">
                             <div class="flex flex-wrap gap-1.5">
-                                <button onclick="set3DStep(0)" id="btn-3d-0" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#0055FF] hover:bg-[#3B82F6] text-white transition">Ecosistema Completo</button>
+                                <button onclick="set3DStep(0)" id="btn-3d-0" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--color-electric)] hover:bg-[#3B82F6] text-white transition">Ecosistema Completo</button>
                                 <button onclick="set3DStep(1)" id="btn-3d-1" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white/10 hover:bg-white/20 text-white/85 transition">1. Convenio de Inversión</button>
                                 <button onclick="set3DStep(2)" id="btn-3d-2" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white/10 hover:bg-white/20 text-white/85 transition">2. Ejecución + Supervisión EPS</button>
                                 <button onclick="set3DStep(3)" id="btn-3d-3" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white/10 hover:bg-white/20 text-white/85 transition">3. Conformidad y CIPRL</button>
@@ -380,10 +359,10 @@
                     <!-- Panel Explicativo del Escenario 3D (Tarjeta Editorial Blanca) -->
                     <div class="lg:col-span-4 editorial-card rounded-2xl p-6 flex flex-col justify-between shadow-sm">
                         <div>
-                            <span id="step-badge" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-[#EFF6FF] text-[#041473] border border-[#BFDBFE] mb-3">
+                            <span id="step-badge" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-[#EFF6FF] text-[color:var(--color-royal-dark)] border border-[#BFDBFE] mb-3">
                                 MAPA DE ACTORES OXI
                             </span>
-                            <h3 id="step-title" class="text-xl font-extrabold text-[#041473] mb-3 leading-snug">
+                            <h3 id="step-title" class="text-xl font-extrabold text-[color:var(--color-royal-dark)] mb-3 leading-snug">
                                 Articulación entre Sector Público y Privado
                             </h3>
                             <p id="step-desc" class="text-[#334155] [&_strong]:text-[#0F172A] text-xs sm:text-sm leading-relaxed mb-5">
@@ -393,7 +372,7 @@
                             <div class="space-y-2.5 border-t border-[#E2E8F0] pt-4 text-xs">
                                 <div class="font-bold uppercase tracking-wider text-[#64748B] mb-1">Diferenciación de Agentes Privados:</div>
                                 <div class="p-3 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0] text-[#334155]">
-                                    <strong class="text-[#041473]">🏢 Empresa Privada (Financista):</strong> Firma el Convenio de Inversión (individual o en consorcio), financia el proyecto y recibe el certificado <strong class="text-[#0F172A]">CIPRL</strong>.
+                                    <strong class="text-[color:var(--color-royal-dark)]">🏢 Empresa Privada (Financista):</strong> Firma el Convenio de Inversión (individual o en consorcio), financia el proyecto y recibe el certificado <strong class="text-[#0F172A]">CIPRL</strong>.
                                 </div>
                                 <div class="p-3 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0] text-[#334155]">
                                     <strong class="text-emerald-700">👷 Empresa Ejecutora (Contratista):</strong> Construye la obra y elabora el expediente técnico (inscrita en el RNP del OSCE).
@@ -417,7 +396,7 @@
         <section id="alcances-oxi" class="editorial-band editorial-band--white">
             <div class="max-w-5xl mx-auto px-4 sm:px-8 py-14 sm:py-16 space-y-6">
                 <div class="max-w-3xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                         3. Radiografía Completa de Obras por Impuestos: ¿Qué financia, cómo se propone y cómo superar sus Cuellos de Botella?
                     </h2>
                     <p class="text-[#334155] text-sm sm:text-base leading-relaxed">
@@ -427,13 +406,13 @@
 
                 <!-- Selector Interactivo de 3 Pestañas 100% OxI -->
                 <div class="flex flex-wrap justify-center gap-2.5">
-                    <button onclick="switchMechanism('alcances')" id="btn-mec-alcances" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[#0055FF] hover:bg-[#041473] text-white border border-[#0055FF] shadow-md transition">
+                    <button onclick="switchMechanism('alcances')" id="btn-mec-alcances" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[var(--color-electric)] hover:bg-[var(--color-royal-dark)] text-white border border-[color:var(--color-electric)] shadow-md transition">
                         📦 ¿Qué se puede financiar y quiénes participan?
                     </button>
-                    <button onclick="switchMechanism('modalidades')" id="btn-mec-modalidades" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[#041473] border border-[#CBD5E1] transition">
+                    <button onclick="switchMechanism('modalidades')" id="btn-mec-modalidades" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[color:var(--color-royal-dark)] border border-[#CBD5E1] transition">
                         💡 Iniciativa Privada, Mancomunidades y Empaquetamiento
                     </button>
-                    <button onclick="switchMechanism('cuellos')" id="btn-mec-cuellos" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[#041473] border border-[#CBD5E1] transition">
+                    <button onclick="switchMechanism('cuellos')" id="btn-mec-cuellos" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[color:var(--color-royal-dark)] border border-[#CBD5E1] transition">
                         ⏱️ Los 6 Cuellos de Botella en Municipios y Soluciones
                     </button>
                 </div>
@@ -443,7 +422,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                         <!-- 7 Componentes financiables -->
                         <div class="lg:col-span-7 space-y-3">
-                            <h3 class="text-lg font-extrabold text-[#041473] flex items-center gap-2">
+                            <h3 class="text-lg font-extrabold text-[color:var(--color-royal-dark)] flex items-center gap-2">
                                 <span>🏗️</span> Los 7 Componentes que una Municipalidad puede financiar vía OxI
                             </h3>
                             <p class="text-xs sm:text-sm text-[#334155] leading-relaxed">
@@ -498,31 +477,31 @@
                         <!-- 4 Requisitos obligatorios y fuentes -->
                         <div class="lg:col-span-5 bg-white rounded-2xl p-5 border border-[#E2E8F0] flex flex-col justify-between space-y-4 shadow-sm">
                             <div>
-                                <div class="text-xs font-black uppercase tracking-wider text-[#041473] mb-3">
+                                <div class="text-xs font-black uppercase tracking-wider text-[color:var(--color-royal-dark)] mb-3">
                                     ✅ 4 Requisitos que debe cumplir todo Proyecto OxI
                                 </div>
                                 <ul class="space-y-2.5 text-xs text-[#334155]">
                                     <li class="flex items-start gap-2">
-                                        <span class="text-[#0055FF] font-extrabold">1.</span>
+                                        <span class="text-[color:var(--color-electric)] font-extrabold">1.</span>
                                         <span><strong class="text-[#0F172A]">Armonía con Planes de Desarrollo:</strong> Debe estar alineado al Plan de Desarrollo Concertado Regional y/o Local del distrito.</span>
                                     </li>
                                     <li class="flex items-start gap-2">
-                                        <span class="text-[#0055FF] font-extrabold">2.</span>
+                                        <span class="text-[color:var(--color-electric)] font-extrabold">2.</span>
                                         <span><strong class="text-[#0F172A]">Consistencia con el PMI:</strong> Cumplir con los objetivos, metas e indicadores de cierre de brechas de la <em>Programación Multianual de Inversiones</em>.</span>
                                     </li>
                                     <li class="flex items-start gap-2">
-                                        <span class="text-[#0055FF] font-extrabold">3.</span>
+                                        <span class="text-[color:var(--color-electric)] font-extrabold">3.</span>
                                         <span><strong class="text-[#0F172A]">Viabilidad en Invierte.pe:</strong> Contar con declaratoria de viabilidad activa en el Banco de Inversiones.</span>
                                     </li>
                                     <li class="flex items-start gap-2">
-                                        <span class="text-[#0055FF] font-extrabold">4.</span>
+                                        <span class="text-[color:var(--color-electric)] font-extrabold">4.</span>
                                         <span><strong class="text-[#0F172A]">Tope CIPRL y Regla Fiscal:</strong> Estar dentro del Límite Máximo de Emisión de CIPRL publicado anualmente por el MEF mediante Decreto Supremo.</span>
                                     </li>
                                 </ul>
                             </div>
 
                             <div class="p-3.5 rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] text-[11px] text-[#334155]">
-                                <strong class="text-[#041473] block mb-1">💡 ¿Y si el distrito recibe poco Canon?</strong>
+                                <strong class="text-[color:var(--color-royal-dark)] block mb-1">💡 ¿Y si el distrito recibe poco Canon?</strong>
                                 Tal como destaca <em>Sánchez Povis (2016)</em>, los gobiernos locales que perciban menos de S/ 2.5 millones de canon también pueden financiar OxI con cargo a fondos especiales determinados por el MEF (como FONIE, FONIPREL/FIDT, entre otros) o en cofinanciamiento.
                             </div>
                         </div>
@@ -533,32 +512,32 @@
                 <div id="mec-view-modalidades" class="hidden editorial-card--tint rounded-3xl p-6 sm:p-8 space-y-5">
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
                         <div class="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2.5 editorial-card-hover">
-                            <div class="text-xs font-black uppercase text-[#0055FF]">1. Propuesta del Sector Privado (Petición de Gracia)</div>
+                            <div class="text-xs font-black uppercase text-[color:var(--color-electric)]">1. Propuesta del Sector Privado (Petición de Gracia)</div>
                             <p class="text-xs text-[#334155] leading-relaxed">
                                 En distritos como los de la provincia de Huari, una empresa privada no tiene que esperar a que el municipio tenga listo el proyecto. Puede presentar una <strong class="text-[#0F172A]">Carta de Intención</strong> proponiendo una obra nueva, elaborar el estudio de preinversión y lograr su viabilidad.
                             </p>
                             <div class="p-3 rounded-xl bg-[#F4F7FB] text-[11px] text-[#334155] border border-[#E2E8F0]">
-                                <strong class="text-[#041473]">Reembolso garantizado:</strong> El costo de elaborar el estudio de preinversión (hasta el 2% - 5% del monto de inversión) se le reconoce a la empresa privada en el primer CIPRL.
+                                <strong class="text-[color:var(--color-royal-dark)]">Reembolso garantizado:</strong> El costo de elaborar el estudio de preinversión (hasta el 2% - 5% del monto de inversión) se le reconoce a la empresa privada en el primer CIPRL.
                             </div>
                         </div>
 
                         <div class="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2.5 editorial-card-hover">
-                            <div class="text-xs font-black uppercase text-[#041473]">2. Mancomunidades y Cofinanciamiento</div>
+                            <div class="text-xs font-black uppercase text-[color:var(--color-royal-dark)]">2. Mancomunidades y Cofinanciamiento</div>
                             <p class="text-xs text-[#334155] leading-relaxed">
                                 ¿Qué pasa si una carretera interdistrital o una planta de agua supera el tope CIPRL de una sola municipalidad distrital (como Pontó)? La Ley permite que <strong class="text-[#0F172A]">Mancomunidades Municipales</strong>, varios Gobiernos Locales, el Gobierno Regional de Áncash o un Ministerio firmen un <strong class="text-[#0F172A]">Convenio de Cofinanciamiento / Colaboración</strong>.
                             </p>
                             <div class="p-3 rounded-xl bg-[#F4F7FB] text-[11px] text-[#334155] border border-[#E2E8F0]">
-                                <strong class="text-[#041473]">Suma de Topes:</strong> Así se unen los límites CIPRL de varias entidades para ejecutar un proyecto de alto impacto territorial.
+                                <strong class="text-[color:var(--color-royal-dark)]">Suma de Topes:</strong> Así se unen los límites CIPRL de varias entidades para ejecutar un proyecto de alto impacto territorial.
                             </div>
                         </div>
 
                         <div class="p-5 rounded-2xl bg-white border border-[#E2E8F0] space-y-2.5 editorial-card-hover">
-                            <div class="text-xs font-black uppercase text-[#0055FF]">3. Empaquetamiento de Proyectos Distritales</div>
+                            <div class="text-xs font-black uppercase text-[color:var(--color-electric)]">3. Empaquetamiento de Proyectos Distritales</div>
                             <p class="text-xs text-[#334155] leading-relaxed">
                                 El estudio de <em>AFIN / EY</em> advierte que muchas municipalidades tienen decenas de proyectos pequeños aislados (ej. veredas o postas por separado) que no atraen postores. La solución estratégica es el <strong class="text-[#0F172A]">Empaquetamiento de Proyectos</strong> con coincidencia geográfica o temática.
                             </p>
                             <div class="p-3 rounded-xl bg-[#F4F7FB] text-[11px] text-[#334155] border border-[#E2E8F0]">
-                                <strong class="text-[#0055FF]">Economías de Escala:</strong> Unir 4 o 5 proyectos distritales en un solo paquete reduce costos administrativos y atrae a las grandes empresas financistas.
+                                <strong class="text-[color:var(--color-electric)]">Economías de Escala:</strong> Unir 4 o 5 proyectos distritales en un solo paquete reduce costos administrativos y atrae a las grandes empresas financistas.
                             </div>
                         </div>
                     </div>
@@ -568,14 +547,14 @@
                 <div id="mec-view-cuellos" class="hidden editorial-card--tint rounded-3xl p-6 sm:p-8 space-y-5">
                     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#E2E8F0] pb-4">
                         <div>
-                            <h3 class="text-lg font-extrabold text-[#041473]">
+                            <h3 class="text-lg font-extrabold text-[color:var(--color-royal-dark)]">
                                 Diagnóstico Real en Áncash: Los 6 Cuellos de Botella del Proceso OxI y cómo resolverlos
                             </h3>
                             <p class="text-xs sm:text-sm text-[#334155] mt-1">
                                 Un estudio empírico sobre <strong class="text-[#0F172A]">proyectos adjudicados en la región Áncash</strong> (<em>Salinas Rivas, 2015</em>) y las entrevistas de <em>EY / AFIN</em> evaluaron los 30 hitos de la ruta crítica de OxI, identificando los <strong class="text-[#0F172A]">6 puntos donde más se demoran las municipalidades</strong> frente al plazo óptimo:
                             </p>
                         </div>
-                        <span class="px-3 py-1.5 rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] text-[#041473] text-xs font-bold shrink-0">
+                        <span class="px-3 py-1.5 rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] text-[color:var(--color-royal-dark)] text-xs font-bold shrink-0">
                             📊 Evidencia Empírica en Gobiernos Locales
                         </span>
                     </div>
@@ -585,51 +564,51 @@
                             <thead>
                                 <tr class="border-b-2 border-[#E2E8F0] text-[11px] uppercase tracking-wider text-[#64748B]">
                                     <th class="py-3 px-3">Hito Crítico (Cuello de Botella)</th>
-                                    <th class="py-3 px-3 text-center text-[#0055FF]">Tiempo Real Promedio</th>
+                                    <th class="py-3 px-3 text-center text-[color:var(--color-electric)]">Tiempo Real Promedio</th>
                                     <th class="py-3 px-3 text-center text-emerald-700">Tiempo Óptimo / Legal</th>
                                     <th class="py-3 px-3">Causa Principal en Municipalidades</th>
-                                    <th class="py-3 px-3 text-[#041473]">Solución Estratégica para el Municipio</th>
+                                    <th class="py-3 px-3 text-[color:var(--color-royal-dark)]">Solución Estratégica para el Municipio</th>
                                 </tr>
                             </thead>
                             <tbody class="divide-y divide-[#E2E8F0] text-xs">
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">1. Obtención del Acuerdo de Concejo</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">111 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">111 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">40 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Errores en códigos Invierte.pe/SNIP, montos mal consignados en actas y demora política en sesionar.</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Usar estrictamente los formatos modelo de ProInversión desde el primer día.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">2. Solicitud del Informe Previo a CGR</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">85 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">85 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">18 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Asesores externos que no radican en el distrito y demora en armar los informes técnico, legal y financiero.</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Instalar un <strong>Comité OxI Municipal</strong> permanente que centralice el expediente para Contraloría.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">3. Verificación de Calidad del Estudio</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">44 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">44 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">2 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Perfiles viabilizados sin contenidos mínimos (saneamiento físico-legal de terrenos incompleto o sin cálculos).</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Involucrar a la empresa privada desde la preinversión o auditar terrenos antes de priorizar.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">4. Contratación del Supervisor (EPS)</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">69 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">69 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">7 a 25 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Municipios postergan el concurso de la EPS o fijan honorarios muy bajos que dejan desierto el proceso.</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Convocar a la EPS <strong>en simultáneo</strong> con la Empresa Financista y financiar su costo vía CIPRL.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">5. Aprobación del Expediente Técnico</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">54 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">54 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">15 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Falta de especialistas internos en la municipalidad distrital o nuevas revisiones por cambio de gestión.</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Entregas parciales y mesas técnicas conjuntas entre la Empresa Privada, la EPS y la Unidad Ejecutora.</td>
                                 </tr>
                                 <tr>
                                     <td class="py-3 px-3 font-bold text-[#0F172A]">6. Entrega de Obra y Registro SIAF / CIPRL</td>
-                                    <td class="py-3 px-3 text-center font-extrabold text-[#0055FF]">51 días</td>
+                                    <td class="py-3 px-3 text-center font-extrabold text-[color:var(--color-electric)]">51 días</td>
                                     <td class="py-3 px-3 text-center font-extrabold text-emerald-700">20 días</td>
                                     <td class="py-3 px-3 text-[#334155]">Desconocimiento del operador municipal sobre cómo registrar la afectación presupuestal en el SIAF-SP.</td>
                                     <td class="py-3 px-3 text-[#0F172A]">Asistencia de implantadores CONECTAMEF y aplicación de silencio positivo con la conformidad de la EPS.</td>
@@ -645,7 +624,7 @@
         <section id="fases-oxi" class="editorial-band editorial-band--tint">
             <div class="max-w-5xl mx-auto px-4 sm:px-8 py-14 sm:py-16 space-y-6">
                 <div class="max-w-3xl mx-auto space-y-3 text-center sm:text-left">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                         4. Las 4 Fases de Obras por Impuestos en una Municipalidad Distrital
                     </h2>
                     <p class="text-[#334155] text-sm sm:text-base leading-relaxed">
@@ -697,17 +676,17 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                         <div class="lg:col-span-4 flex flex-col items-center justify-center p-6 rounded-2xl bg-[#F4F7FB] border border-[#E2E8F0] text-center min-h-[220px]">
                             <div id="phase-illustration" class="floating text-5xl mb-3">📋🏛️🎯</div>
-                            <h4 id="phase-illust-title" class="text-base font-extrabold text-[#041473]">Acuerdo de Concejo Municipal</h4>
+                            <h4 id="phase-illust-title" class="text-base font-extrabold text-[color:var(--color-royal-dark)]">Acuerdo de Concejo Municipal</h4>
                             <p id="phase-illust-sub" class="text-xs text-[#64748B] mt-2 leading-relaxed">
                                 El municipio aprueba su Lista de Proyectos Priorizados y la remite a ProInversión para su publicación oficial.
                             </p>
                         </div>
 
                         <div class="lg:col-span-8 space-y-4">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#041473] text-xs font-bold" id="phase-tag">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[color:var(--color-royal-dark)] text-xs font-bold" id="phase-tag">
                                 FASE 1 DE 4 • PRIORIZACIÓN MUNICIPAL
                             </div>
-                            <h3 id="phase-title" class="text-xl sm:text-2xl font-extrabold text-[#041473]">
+                            <h3 id="phase-title" class="text-xl sm:text-2xl font-extrabold text-[color:var(--color-royal-dark)]">
                                 Fase 1: Priorización de Proyectos Viables
                             </h3>
                             <p id="phase-description" class="text-[#334155] text-sm leading-relaxed">
@@ -715,7 +694,7 @@
                             </p>
                             <div id="phase-bullets" class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                                 <div class="p-3.5 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0]">
-                                    <div class="text-xs font-extrabold text-[#0055FF] mb-1">💡 Iniciativa Pública o Privada</div>
+                                    <div class="text-xs font-extrabold text-[color:var(--color-electric)] mb-1">💡 Iniciativa Pública o Privada</div>
                                     <div class="text-xs text-[#334155]">Las empresas privadas pueden proponer nuevos proyectos o actualizar estudios de preinversión, recuperando ese costo en el primer CIPRL.</div>
                                 </div>
                                 <div class="p-3.5 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0]">
@@ -733,7 +712,7 @@
         <section id="simulador" class="editorial-band editorial-band--white">
             <div class="max-w-5xl mx-auto px-4 sm:px-8 py-14 sm:py-16 space-y-6">
                 <div>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#041473] leading-tight">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[color:var(--color-royal-dark)] leading-tight">
                         5. Simulador de Certificados CIPRL (Empresa Privada & Municipalidad Distrital)
                     </h2>
                     <p class="text-[#334155] text-sm sm:text-base mt-2 max-w-3xl">
@@ -747,9 +726,9 @@
                         <div>
                             <div class="flex justify-between items-center mb-2 gap-2">
                                 <label class="text-xs sm:text-sm font-bold text-[#0F172A]">1. Impuesto a la Renta Anual de la Empresa Financista:</label>
-                                <span id="val-ir" class="text-base sm:text-lg font-extrabold text-[#0055FF] shrink-0">S/ 20,000,000</span>
+                                <span id="val-ir" class="text-base sm:text-lg font-extrabold text-[color:var(--color-electric)] shrink-0">S/ 20,000,000</span>
                             </div>
-                            <input id="slider-ir" type="range" min="4" max="80" value="20" step="1" oninput="updateSimulator()" class="w-full accent-[#0055FF] cursor-pointer h-2 bg-slate-200 rounded-lg">
+                            <input id="slider-ir" type="range" min="4" max="80" value="20" step="1" oninput="updateSimulator()" class="w-full accent-[var(--color-electric)] cursor-pointer h-2 bg-slate-200 rounded-lg">
                             <div class="flex justify-between text-[11px] text-[#64748B] mt-1 font-medium">
                                 <span>S/ 4 Millones</span>
                                 <span>S/ 40 Millones</span>
@@ -760,9 +739,9 @@
                         <div>
                             <div class="flex justify-between items-center mb-2 gap-2">
                                 <label class="text-xs sm:text-sm font-bold text-[#0F172A]">2. Inversión Total del Proyecto Distrital (Inc. Expediente y EPS):</label>
-                                <span id="val-obra" class="text-base sm:text-lg font-extrabold text-[#0055FF] shrink-0">S/ 8,000,000</span>
+                                <span id="val-obra" class="text-base sm:text-lg font-extrabold text-[color:var(--color-electric)] shrink-0">S/ 8,000,000</span>
                             </div>
-                            <input id="slider-obra" type="range" min="1" max="40" value="8" step="1" oninput="updateSimulator()" class="w-full accent-[#0055FF] cursor-pointer h-2 bg-slate-200 rounded-lg">
+                            <input id="slider-obra" type="range" min="1" max="40" value="8" step="1" oninput="updateSimulator()" class="w-full accent-[var(--color-electric)] cursor-pointer h-2 bg-slate-200 rounded-lg">
                             <div class="flex justify-between text-[11px] text-[#64748B] mt-1 font-medium">
                                 <span>S/ 1 Millón</span>
                                 <span>S/ 20 Millones</span>
@@ -773,13 +752,13 @@
                         <div>
                             <div class="flex justify-between items-center mb-2 gap-2">
                                 <label class="text-xs sm:text-sm font-bold text-[#0F172A]">3. Porcentaje de Aplicación Tributaria Anual:</label>
-                                <span id="val-tope-pct" class="text-xs font-bold px-2.5 py-1 rounded-md bg-[#EFF6FF] border border-[#BFDBFE] text-[#041473]">50% del IR (Regla General)</span>
+                                <span id="val-tope-pct" class="text-xs font-bold px-2.5 py-1 rounded-md bg-[#EFF6FF] border border-[#BFDBFE] text-[color:var(--color-royal-dark)]">50% del IR (Regla General)</span>
                             </div>
                             <div class="grid grid-cols-2 gap-2.5">
-                                <button onclick="setTaxLimit(0.5)" id="btn-limit-50" class="py-2.5 px-3 rounded-xl text-xs font-bold bg-[#0055FF] text-white border border-[#0055FF] shadow-md transition">
+                                <button onclick="setTaxLimit(0.5)" id="btn-limit-50" class="py-2.5 px-3 rounded-xl text-xs font-bold bg-[var(--color-electric)] text-white border border-[color:var(--color-electric)] shadow-md transition">
                                     Tope Estándar (50% del IR)
                                 </button>
-                                <button onclick="setTaxLimit(0.8)" id="btn-limit-80" class="py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[#0055FF] hover:text-[#041473] transition">
+                                <button onclick="setTaxLimit(0.8)" id="btn-limit-80" class="py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[color:var(--color-electric)] hover:text-[color:var(--color-royal-dark)] transition">
                                     Tope Ampliado (Hasta 80%)
                                 </button>
                             </div>
@@ -789,7 +768,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                             <div class="p-4 rounded-xl bg-white border border-[#E2E8F0]">
                                 <div class="text-xs text-[#64748B] font-semibold">Límite Anual Descontable en SUNAT:</div>
-                                <div id="res-limite" class="text-xl font-extrabold text-[#041473] mt-1">S/ 10,000,000</div>
+                                <div id="res-limite" class="text-xl font-extrabold text-[color:var(--color-royal-dark)] mt-1">S/ 10,000,000</div>
                                 <div class="text-[11px] text-[#64748B] mt-1">Calculado sobre la DJ Anual del ejercicio anterior.</div>
                             </div>
 
@@ -802,13 +781,13 @@
                     </div>
 
                     <!-- Ilustración Visual del Certificado CIPRL Municipal (Diploma Oficial Azul Rey) -->
-                    <div class="lg:col-span-6 flex flex-col justify-between rounded-3xl bg-gradient-to-br from-[#041473] via-[#061B8C] to-[#0A2CB8] border border-[#041473]/25 p-6 relative overflow-hidden shadow-xl text-white">
+                    <div class="lg:col-span-6 flex flex-col justify-between rounded-3xl bg-gradient-to-br from-[var(--color-royal-dark)] via-[var(--color-royal-mid)] to-[var(--color-cobalt-bridge)] border border-brand-royal/25 p-6 relative overflow-hidden shadow-xl text-white">
                         <div class="absolute -right-8 -bottom-8 text-9xl opacity-10 pointer-events-none select-none">📜</div>
 
                         <div>
                             <div class="flex items-center justify-between border-b border-white/20 pb-4">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-xl bg-[#0055FF] text-white flex items-center justify-center font-black text-lg shadow-lg">🇵🇪</div>
+                                    <div class="w-10 h-10 rounded-xl bg-[var(--color-electric)] text-white flex items-center justify-center font-black text-lg shadow-lg">🇵🇪</div>
                                     <div>
                                         <div class="text-[10px] font-bold uppercase tracking-widest text-[#BFDBFE]">DGETP / DGTP - Ministerio de Economía y Finanzas</div>
                                         <div class="text-sm sm:text-base font-extrabold text-white">CERTIFICADO DE INVERSIÓN PÚBLICA (CIPRL)</div>
@@ -843,7 +822,7 @@
                                     </div>
                                     <div class="w-full h-5 rounded-full bg-white/15 overflow-hidden flex border border-white/25">
                                         <div id="bar-obra" class="bg-[#60A5FA] h-full transition-all duration-300" style="width: 40%"></div>
-                                        <div id="bar-cash" class="bg-[#0055FF] h-full transition-all duration-300" style="width: 60%"></div>
+                                        <div id="bar-cash" class="bg-[var(--color-electric)] h-full transition-all duration-300" style="width: 60%"></div>
                                     </div>
                                 </div>
                             </div>
@@ -868,7 +847,7 @@
                 <!-- Conclusión y Referencias Bibliográficas -->
                 <div class="editorial-card rounded-3xl p-7 sm:p-9 space-y-6 shadow-sm">
                     <div class="text-center space-y-4">
-                        <h3 class="text-2xl font-extrabold text-[#041473] max-w-2xl mx-auto">
+                        <h3 class="text-2xl font-extrabold text-[color:var(--color-royal-dark)] max-w-2xl mx-auto">
                             Obras por Impuestos: Eficiencia Privada con Impacto Social Directo en los Distritos
                         </h3>
                         <p class="text-[#334155] text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
@@ -878,7 +857,7 @@
 
                     <!-- Referencias Académicas -->
                     <div class="border-t border-[#E2E8F0] pt-5 text-left max-w-4xl mx-auto">
-                        <div class="text-xs font-bold uppercase tracking-wider text-[#041473] mb-3">📚 Fuentes y Referencias Bibliográficas del Artículo:</div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-[color:var(--color-royal-dark)] mb-3">📚 Fuentes y Referencias Bibliográficas del Artículo:</div>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs text-[#64748B]">
                             <li>• <strong class="text-[#0F172A]">TUO de la Ley N° 29230</strong> y su Reglamento (Impulso a la Inversión Pública Regional y Local con participación del Sector Privado - MEF / ProInversión).</li>
                             <li>• <strong class="text-[#0F172A]">Salinas Rivas, S. F. P. (2015).</strong> <em>Obras por Impuestos: Cuellos de Botella y Propuesta de Mejoras</em> (Caso de 22 PIPs en la región Áncash). Revista Derecho & Sociedad, (45), 273-287.</li>
@@ -890,13 +869,13 @@
 
                 <!-- Tarjeta de Autor Editorial -->
                 <div class="editorial-card rounded-3xl p-7 sm:p-9 flex flex-col sm:flex-row items-center sm:items-start gap-6 max-w-4xl mx-auto shadow-sm">
-                    <img src="fotoperfil.jpg" alt="Brander Trujillo" class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover shrink-0 border-2 border-[#0055FF]/25 shadow-md" />
+                    <img src="fotoperfil.jpg" alt="Brander Trujillo" class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover shrink-0 border-2 border-brand-electric/25 shadow-md" />
                     <div class="space-y-2 text-center sm:text-left">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#041473] bg-[#EFF6FF] border border-[#BFDBFE] px-2.5 py-1 rounded-md">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[color:var(--color-royal-dark)] bg-[#EFF6FF] border border-[#BFDBFE] px-2.5 py-1 rounded-md">
                             Autor del Artículo
                         </span>
-                        <h3 class="text-xl sm:text-2xl font-extrabold text-[#041473]">Brander Trujillo</h3>
-                        <p class="text-xs sm:text-sm font-bold text-[#0055FF]">
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-[color:var(--color-royal-dark)]">Brander Trujillo</h3>
+                        <p class="text-xs sm:text-sm font-bold text-[color:var(--color-electric)]">
                             Ingeniero & Economista · Magíster en Gestión Pública
                         </p>
                         <p class="text-xs sm:text-sm text-[#334155] leading-relaxed pt-1">
@@ -960,24 +939,30 @@
 
       </div>
 
-      <div
-        class="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/75">
-        <span>© <span id="year"></span> Brander Trujillo — Todos los derechos reservados.</span>
+      <!-- Redes Sociales en Footer -->
+      <div class="social-footer-bar pb-8" aria-label="Redes sociales">
+        <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+          </svg>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+        <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
 
-                <div class="flex items-center gap-5">
-          <a href="https://web.facebook.com/brandertrujillomeza" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="Facebook">
-            Facebook
-          </a>
-          <a href="https://www.tiktok.com/@brandertrujillo" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="TikTok">
-            TikTok
-          </a>
-          <a href="https://www.linkedin.com/in/brandertrujillo/" target="_blank" rel="noopener noreferrer"
-            class="hover:text-[#60A5FA] transition" aria-label="LinkedIn">
-            LinkedIn
-          </a>
-        </div>
+      <div class="pt-6 border-t border-white/15 flex items-center justify-center text-center text-xs text-white/75">
+        <span>© <span id="year"></span> Brander Trujillo — Todos los derechos reservados.</span>
       </div>
     </div>
   </footer>
@@ -1044,7 +1029,7 @@
         
         const estBase = new THREE.Mesh(
             new THREE.BoxGeometry(3.4, 2.2, 2.4),
-            new THREE.MeshStandardMaterial({ color: 0x0055ff, roughness: 0.3 })
+            new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.3 })
         );
         estBase.position.y = 1.1;
         estBase.castShadow = true;
@@ -1060,7 +1045,7 @@
         }
         const roofEst = new THREE.Mesh(
             new THREE.ConeGeometry(2.5, 1.2, 4),
-            new THREE.MeshStandardMaterial({ color: 0x041473 })
+            new THREE.MeshStandardMaterial({ color: 0x111216 })
         );
         roofEst.position.y = 2.8;
         roofEst.rotation.y = Math.PI / 4;
@@ -1172,7 +1157,7 @@
             for (let i = 0; i <= 3; i++) {
                 const btn = document.getElementById(`btn-3d-${i}`);
                 btn.className = (i === step)
-                    ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-[#0055FF] hover:bg-[#3B82F6] text-white transition"
+                    ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--color-electric)] hover:bg-[#3B82F6] text-white transition"
                     : "px-3 py-1.5 rounded-lg text-xs font-bold bg-white/10 hover:bg-white/20 text-white/85 transition";
             }
 
@@ -1265,10 +1250,10 @@
                 const btn = document.getElementById(`btn-mec-${t}`);
                 if (t === tab) {
                     view.classList.remove('hidden');
-                    btn.className = "px-4 py-2.5 rounded-xl text-xs font-bold bg-[#0055FF] hover:bg-[#041473] text-white border border-[#0055FF] shadow-md transition";
+                    btn.className = "px-4 py-2.5 rounded-xl text-xs font-bold bg-[var(--color-electric)] hover:bg-[var(--color-royal-dark)] text-white border border-[color:var(--color-electric)] shadow-md transition";
                 } else {
                     view.classList.add('hidden');
-                    btn.className = "px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[#041473] border border-[#CBD5E1] transition";
+                    btn.className = "px-4 py-2.5 rounded-xl text-xs font-bold bg-[#F4F7FB] hover:bg-[#EFF6FF] text-[#334155] hover:text-[color:var(--color-royal-dark)] border border-[#CBD5E1] transition";
                 }
             });
         }
@@ -1343,7 +1328,7 @@
 
             document.getElementById('phase-bullets').innerHTML = `
                 <div class="p-3.5 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0]">
-                    <div class="text-xs font-extrabold text-[#0055FF] mb-1">${d.b1Title}</div>
+                    <div class="text-xs font-extrabold text-[color:var(--color-electric)] mb-1">${d.b1Title}</div>
                     <div class="text-xs text-[#334155]">${d.b1Text}</div>
                 </div>
                 <div class="p-3.5 rounded-xl bg-[#F4F7FB] border border-[#E2E8F0]">
@@ -1365,12 +1350,12 @@
             const labelPct = document.getElementById('val-tope-pct');
 
             if (pct === 0.8) {
-                btn80.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-[#0055FF] text-white border border-[#0055FF] shadow-md transition";
-                btn50.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[#0055FF] hover:text-[#041473] transition";
+                btn80.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-[var(--color-electric)] text-white border border-[color:var(--color-electric)] shadow-md transition";
+                btn50.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[color:var(--color-electric)] hover:text-[color:var(--color-royal-dark)] transition";
                 labelPct.innerText = "Hasta 80% (Tope Ampliado)";
             } else {
-                btn50.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-[#0055FF] text-white border border-[#0055FF] shadow-md transition";
-                btn80.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[#0055FF] hover:text-[#041473] transition";
+                btn50.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-[var(--color-electric)] text-white border border-[color:var(--color-electric)] shadow-md transition";
+                btn80.className = "py-2.5 px-3 rounded-xl text-xs font-bold bg-white text-[#334155] border border-[#CBD5E1] hover:border-[color:var(--color-electric)] hover:text-[color:var(--color-royal-dark)] transition";
                 labelPct.innerText = "50% del IR (Regla General)";
             }
             updateSimulator();
@@ -1396,7 +1381,7 @@
 
             const saldoEl = document.getElementById('res-saldo');
             if (saldoFuturo > 0) {
-                saldoEl.innerHTML = `<span class="text-[#041473] font-bold">Quedan ${formatSoles(saldoFuturo)} en CIPRL para el siguiente año (con +2% de reajuste).</span>`;
+                saldoEl.innerHTML = `<span class="text-[color:var(--color-royal-dark)] font-bold">Quedan ${formatSoles(saldoFuturo)} en CIPRL para el siguiente año (con +2% de reajuste).</span>`;
             } else {
                 saldoEl.innerHTML = `<span class="text-emerald-800 font-semibold">¡Se recupera el 100% de la obra en el primer año fiscal!</span>`;
             }
